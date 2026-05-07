@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RJ Store – Your Everyday Essentials</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; }
+        
+        .floating-whatsapp {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 35px;
+            line-height: 60px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+        .floating-whatsapp:hover { transform: scale(1.1); box-shadow: 0px 15px 30px rgba(37, 211, 102, 0.4); }
+
+        .hero-bg { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Custom Shimmer Animation for the Banner */
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .shimmer-text {
+            background: linear-gradient(90deg, #1f2937, #facc15, #1f2937);
+            background-size: 200% 100%;
+            animation: shimmer 3s infinite linear;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Deal of the Day Banner -->
+    <div class="bg-yellow-400 text-center py-3 text-sm font-bold text-gray-800 shadow-md sticky top-0 z-50">
+        <span class="inline-block animate-pulse">🥳 Deal of the Day: Buy 10 Cakes, get a pencil FREE! 🖍️</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-24 px-4 text-center">
+        <div class="max-w-4xl mx-auto" data-aos="fade-up">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Welcome to <span class="text-yellow-300">RJ Store</span></h1>
+            <p class="text-xl md:text-2xl mb-6 opacity-90">Quick Snacks. Fresh Stationery. Daily Essentials.</p>
+            <p class="text-lg mb-8 max-w-2xl mx-auto italic text-indigo-100">"Serving the Padmerhat neighborhood with quality products at the best prices."</p>
+            <a href="#location" class="bg-yellow-400 text-gray-900 px-10 py-4 rounded-full text-lg font-bold hover:bg-white hover:scale-105 transition-all duration-300 shadow-2xl inline-block">
+                <i class="fas fa-map-marker-alt mr-2"></i>Visit Shop
+            </a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-gray-800" data-aos="fade-up">Our Products</h2>
+            <div class="w-24 h-1 bg-yellow-400 mx-auto mb-12"></div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product Card -->
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-5xl mb-4 bg-orange-100 w-20 h-20 flex items-center justify-center rounded-2xl"><i class="fas fa-cookie-bite text-orange-500"></i></div>
+                    <h3 class="text-2xl font-bold mb-2">Snacks</h3>
+                    <p class="text-gray-500 mb-4">Lays, Kurkure, & Local Favorites</p>
+                    <span class="text-3xl font-black text-green-600">₹5</span>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-5xl mb-4 bg-pink-100 w-20 h-20 flex items-center justify-center rounded-2xl"><i class="fas fa-birthday-cake text-pink-500"></i></div>
+                    <h3 class="text-2xl font-bold mb-2">Bakery</h3>
+                    <p class="text-gray-500 mb-4">Cream Cakes & Biscuits</p>
+                    <span class="text-3xl font-black text-green-600">₹5 — ₹20</span>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="text-5xl mb-4 bg-blue-100 w-20 h-20 flex items-center justify-center rounded-2xl"><i class="fas fa-wine-bottle text-blue-500"></i></div>
+                    <h3 class="text-2xl font-bold mb-2">Cold Drinks</h3>
+                    <p class="text-gray-500 mb-4">Frooti, Lassi, Campa, Sprite</p>
+                    <span class="text-3xl font-black text-green-600">₹5 — ₹10</span>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="text-5xl mb-4 bg-indigo-100 w-20 h-20 flex items-center justify-center rounded-2xl"><i class="fas fa-book text-blue-600"></i></div>
+                    <h3 class="text-2xl font-bold mb-2">Stationery</h3>
+                    <p class="text-gray-500 mb-4">Khata, Pens, Pencils, Erasers</p>
+                    <span class="text-2xl font-bold text-green-600">From ₹3</span>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 lg:col-span-2" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="flex items-center gap-6">
+                        <div class="text-5xl bg-purple-100 w-20 h-20 flex items-center justify-center rounded-2xl"><i class="fas fa-spray-can text-purple-500"></i></div>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-1">Home Care</h3>
+                            <p class="text-gray-500">Surf Excel, Sunlight, Ariel Detergents</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours -->
+    <section id="location" class="bg-gray-900 text-white py-20 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-12" data-aos="fade-down">📍 Find Us</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-left space-y-6" data-aos="fade-right">
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-map-marked-alt text-yellow-400 text-3xl mt-1"></i>
+                        <div>
+                            <h4 class="text-xl font-bold">Address</h4>
+                            <p class="text-gray-300">Padmerhat, Kalikapota, Usthi<br>South 24 Pgs, PIN 743355</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-landmark text-yellow-400 text-3xl mt-1"></i>
+                        <div>
+                            <h4 class="text-xl font-bold">Landmark</h4>
+                            <p class="text-gray-300">Near Saptagram High School &<br>Global Study Centre</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-clock text-yellow-400 text-3xl mt-1"></i>
+                        <div>
+                            <h4 class="text-xl font-bold">Store Timing</h4>
+                            <p class="text-gray-300">Mon – Sat: 8:00 AM – 9:00 PM</p>
+                            <p class="text-gray-300">Sunday: 9:00 AM – 1:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-3xl border border-gray-700 shadow-2xl" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold mb-4 text-yellow-300">Easy Payment</h3>
+                    <div class="flex justify-around text-4xl mb-6">
+                        <i class="fab fa-google-pay text-blue-400"></i>
+                        <i class="fas fa-qrcode text-white"></i>
+                        <i class="fas fa-money-bill-wave text-green-400"></i>
+                    </div>
+                    <p class="text-gray-400">We accept Cash, GPay, PhonePe, and all major UPI apps at the counter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="bg-white py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-12 text-gray-800">📞 Get In Touch</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <a href="tel:9062603665" class="group p-8 bg-blue-50 rounded-2xl hover:bg-blue-600 hover:text-white transition-all duration-300 shadow-md">
+                    <i class="fas fa-phone-alt text-3xl mb-4 text-blue-600 group-hover:text-white"></i>
+                    <h4 class="text-xl font-bold">Call Us</h4>
+                    <p>9062603665</p>
+                </a>
+                <a href="mailto:unlimited.storage.photos069@gmail.com" class="group p-8 bg-purple-50 rounded-2xl hover:bg-purple-600 hover:text-white transition-all duration-300 shadow-md">
+                    <i class="fas fa-envelope text-3xl mb-4 text-purple-600 group-hover:text-white"></i>
+                    <h4 class="text-xl font-bold">Email Us</h4>
+                    <p class="text-sm break-all">unlimited.storage.photos069@gmail.com</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10 px-4 text-center border-t border-gray-800">
+        <p class="opacity-70">&copy; 2026 RJ Store. Padmerhat, West Bengal. <br> Made with ❤️ for the community.</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/9062603665?text=Hi%20RJ%20Store!%20I%20want%20to%20ask%20about..." class="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
